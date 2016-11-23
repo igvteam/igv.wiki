@@ -25,6 +25,8 @@ nTracks | Number of tracks | int
  | _List of track names (n = nTracks)_ |
 trackName | Name of track | string
  | _End list of track names_ |
+genomeId | Genome identifier (e.g. hg19) | string
+flags | Flags | int
 
     FixedTile
     ---------
@@ -63,9 +65,15 @@ trackName | Name of track | string
     [attribute key (string)
      attribute value (string]
 
-    Master Index
-    -----------
-    feature index position (long)  (-1 if no features)
+## Master Index
+
+Field | Description | Type | Value
+------|-------------|------|------
+nDatasets | Number of datasets | int
+ | _List of datasets (n=nDatasets)_ |
+name | dataset name | string
+position | dataset file position | long
+
     # datasets
     [dataset name (string)
      position (long)
