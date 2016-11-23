@@ -16,15 +16,15 @@ indexPosition | file position of index section | int
 indexSize | size in bytes of index section | int
 headerSize | size in bytes of the remainder of the header section | int
 nWindowFunctions | number of window functions | int
- | _List of window functions (n = nWindowFunctions)_ |
+ | **_List of window functions (n = nWindowFunctions)_** |
 windowFunction | window function name | string | mean median min max percentile2 percentile10 percentile90 percentile98 stddev count density
- | _End list of window functions_ |
+ | **_End list of window functions_**|
 trackType |  | string
 trackLine | UCSC style track line | string
 nTracks | number of tracks | int
- | _List of track names (n = nTracks)_ |
+ | **_List of track names (n = nTracks)_** |
 trackName | name of track | string
- | _End list of track names_ |
+ | **_End list of track names_** |
 genomeId | genome identifier (e.g. hg19) | string
 flags | Flags | int
 
@@ -70,17 +70,14 @@ flags | Flags | int
 Field | Description | Type | Value
 ------|-------------|------|------
 nDatasets | Number of datasets | int
- | _List of datasets (n=nDatasets)_ |
+ | **_List of datasets (n=nDatasets)_** |
 name | dataset name | string
 position | dataset file position | long
 nBytes | size of dataset in bytes | int
- | _End list of datasets |
+ | **_End list of datasets_** |
 nGroups | Number of groups | int
- | List of groups (n=nGroups) |
+ | **_List of groups (n=nGroups)_** |
 name | name of group | string
 position | file position of group | int
 nBytes | size of group in bytes | int
- 
-
-
-
+ | **_End list of groups_** | 
