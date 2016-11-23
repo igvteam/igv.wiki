@@ -11,7 +11,7 @@ Master Index
 Field | Description | Type | Value
 ------|-------------|------|------
 magic | TDF magic number | int | TDF\0
-version | Format version number | int
+version | format version number | int
 indexPosition | file position of index section | int
 indexSize | size in bytes of index section | int
 headerSize | size in bytes of the remainder of the header section | int
@@ -21,11 +21,11 @@ windowFunction | window function name | string | mean median min max percentile2
  | _End list of window functions_ |
 trackType |  | string
 trackLine | UCSC style track line | string
-nTracks | Number of tracks | int
+nTracks | number of tracks | int
  | _List of track names (n = nTracks)_ |
-trackName | Name of track | string
+trackName | name of track | string
  | _End list of track names_ |
-genomeId | Genome identifier (e.g. hg19) | string
+genomeId | genome identifier (e.g. hg19) | string
 flags | Flags | int
 
     FixedTile
@@ -73,16 +73,14 @@ nDatasets | Number of datasets | int
  | _List of datasets (n=nDatasets)_ |
 name | dataset name | string
 position | dataset file position | long
-
-    # datasets
-    [dataset name (string)
-     position (long)
-     size in bytes (int)]   
-    # groups
-    [group name
-     position (long)
-     size in bytes (int)]  
-
+nBytes | size of dataset in bytes | int
+ | _End list of datasets |
+nGroups | Number of groups | int
+ | List of groups (n=nGroups) |
+name | name of group | string
+position | file position of group | int
+nBytes | size of group in bytes | int
+ 
 
 
 
