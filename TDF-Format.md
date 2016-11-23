@@ -48,16 +48,26 @@ flags | Flags | int
     ------------
     
 
-    Dataset
-    -------
-    # attributes
-    [attribute key (string)
-     attribute value (string]
-    data type
-    tile width
-    # tiles
-    [tile position
-     tile size (bytes)]  <= THIS IS NOT NECCESSARY
+## Dataset
+
+A dataset is a container for tiles of data at a given zoom level.  Tiles are referenced by file position.  
+
+Field | Description | Type | Value
+------|-------------|------|------
+nAttributes | Number or attributes | int
+ | **_List of attributes (n=nAttributes)_** |
+key | Attribute key | string
+value | Attribute value | string
+ | **_End list of attributes_**
+dataType | Data type | BYTE SHORT INT FLOAT DOUBLE STRING
+tileWidth | Width of each tile in base pairs | float
+nTiles | Number of tiles | int
+ | **_List of tile entries (n=nTiles)_** |
+position | File position for start of tile | long
+size | Size of tile in bytes | int
+ | **_End list of tile entries_** |
+
+
 
     Group
     ------
