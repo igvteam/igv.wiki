@@ -5,19 +5,26 @@ Datasets
 Groups  
 Master Index  
 
-    Header
-    ------
-    magic number  (32 bit int)
-    version       (32 bit int
-    index position  (64 bit long)
-    index size (bytes)  (32 bit int)
-    header size (bytes) (32 bit int -- # of bytes for rest of header).
-    # of window functions
-    [window functions]
-    track type (string)
-    track line (string)
-    # of tracks
-    [track names]
+
+## Header
+
+Field | Description | Type | Value
+------|-------------|------|------
+magic | TDF magic number | int | TDF\0
+version | Format version number | int
+indexPosition | file position of index section | int
+indexSize | size in bytes of index section | int
+headerSize | size in bytes of the remainder of the header section | int
+nWindowFunctions | number of window functions | int
+ | _List of window functions (n = nWindowFunctions)_ |
+windowFunction | window function name | string | mean median min max percentile2 percentile10 percentile90 percentile98 stddev count density
+ | _End list of window functions_ |
+trackType |  | string
+trackLine | UCSC style track line | string
+nTracks | Number of tracks | int
+ | _List of track names (n = nTracks)_ |
+trackName | Name of track | string
+ | _End list of track names_ |
 
     FixedTile
     ---------
