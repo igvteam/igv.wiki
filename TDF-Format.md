@@ -67,13 +67,17 @@ position | File position for start of tile | long
 size | Size of tile in bytes | int
  | **_End list of tile entries_** |
 
+## Group
 
+A Group is a container of key-value pairs, essentially a dictionary.  A TDF file can in theory have an arbitrary number of groups referenced from the group index. In practice only a single group, the "root group" with name "/",  has been used.  The root group contains meta-data for the file contents, such as chromosome names and window functions used for zoom summary data.
 
-    Group
-    ------
-    # attributes
-    [attribute key (string)
-     attribute value (string]
+Field | Description | Type | Value
+------|-------------|------|------
+nAttributes | Number or attributes | int
+ | **_List of attributes (n=nAttributes)_** |
+key | Attribute key | string
+value | Attribute value | string
+ | **_End list of attributes_**
 
 ## Master Index
 
