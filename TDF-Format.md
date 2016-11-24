@@ -59,7 +59,7 @@ nAttributes | Number or attributes | int
 key | Attribute key | string
 value | Attribute value | string
  | **_End list of attributes_**
-dataType | Data type | BYTE SHORT INT FLOAT DOUBLE STRING
+dataType | _ignored_ | string
 tileWidth | Width of each tile in base pairs | float
 nTiles | Number of tiles | int
  | **_List of tile entries (n=nTiles)_** |
