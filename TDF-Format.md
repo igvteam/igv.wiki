@@ -18,35 +18,70 @@ headerSize | size in bytes of the remainder of the header section | int
 nWindowFunctions | number of window functions | int
  | **_List of window functions (n = nWindowFunctions)_** |
 windowFunction | window function name | string | mean median min max percentile2 percentile10 percentile90 percentile98 stddev count density
- | **_End list of window functions_**|
+ | _End list of window functions_ |
 trackType |  | string
 trackLine | UCSC style track line | string
 nTracks | number of tracks | int
- | **_List of track names (n = nTracks)_** |
+ | _List of track names (n = nTracks)_ |
 trackName | name of track | string
- | **_End list of track names_** |
+ | *_End list_ |
 genomeId | genome identifier (e.g. hg19) | string
 flags | Flags | int
 
-    FixedTile
-    ---------
-    Type
-    # Positions
-    Start location
-    Span
-    Data
+## Tiles
 
-    Features
-    ---------
-    magic number    (32 bit int)  <= 'F','E', 'A', 'T'
-    format          (string)  <= bed, gff, other
-    [chr             (string)
-     start           (int)
-     rest of record  (string)]
+This section contains tiles of data.  A tile represents a region of the genome at a specific zoom (resolution) level. Each tile is referenced by a tile index entry of a dataset.  
 
-    FeatureIndex
-    ------------
-    
+
+Field | Description | Type | Value
+------|-------------|------|------
+type | tile format | string | fixedStep variableStep bed bedWithName
+Remainder according to type
+
+### type=fixedStep
+
+Field | Description | Type | Value
+------|-------------|------|------
+nPositions | Number of genomic positions | int 
+start | genomic start position (zero based)| int
+span | genomic span for each data point | float
+ | _List of data points.  Track order first.  (n= nTracks X nPositions)_ |
+datum | data value for track and position | float
+ | _End list_ |
+
+### type=variableStep
+
+Field | Description | Type | Value
+------|-------------|------|------
+tileStart | genomic position for start of tile | int
+span | genomic span for each data point | float
+nPositions | Number of genomic positions | int 
+ | _List of data start positions.  (n= nPositions)_ |
+start | genomic start position (zero based)| int
+ | _End list_ | 
+ | _List of data points.  Track order first.  (n= nTracks X nPositions)_ |
+datum | data value for track and position | float
+ | _End list_
+
+
+### type=bed
+
+Field | Description | Type | Value
+------|-------------|------|------
+nPositions | Number of genomic positions | int 
+ | _List of data start positions.  (n= nPositions)_ |
+start | genomic start position (zero based)| int
+ | _End list_ | 
+ | _List of data end positions.  (n= nPositions)_ |
+end | genomic end position | int
+ | _End list_ | 
+ | _List of data points.  Track order first.  (n= nTracks X nPositions)_ |
+datum | data value for track and position | float
+ | _End list_
+ | _Optional feature names (type = bedWithName)_
+ | _List of data end positions.  (n= nPositions)_ |
+name | feature name | string
+ | _End list_ | 
 
 ## Dataset
 
@@ -55,17 +90,17 @@ A dataset is a container for tiles of data at a given zoom level.  Tiles are ref
 Field | Description | Type | Value
 ------|-------------|------|------
 nAttributes | Number or attributes | int
- | **_List of attributes (n=nAttributes)_** |
+ | _List of attributes (n=nAttributes)_|
 key | Attribute key | string
 value | Attribute value | string
- | **_End list of attributes_**
+ | _End list of attributes_
 dataType | _ignored_ | string
 tileWidth | Width of each tile in base pairs | float
 nTiles | Number of tiles | int
- | **_List of tile entries (n=nTiles)_** |
+ | _List of tile entries (n=nTiles)_ |
 position | File position for start of tile | long
 size | Size of tile in bytes | int
- | **_End list of tile entries_** |
+ | _End list of tile entries_ |
 
 ## Group
 
@@ -74,24 +109,24 @@ A Group is a container of key-value pairs, essentially a dictionary.  A TDF file
 Field | Description | Type | Value
 ------|-------------|------|------
 nAttributes | Number or attributes | int
- | **_List of attributes (n=nAttributes)_** |
+ | _List of attributes (n=nAttributes)_ |
 key | Attribute key | string
 value | Attribute value | string
- | **_End list of attributes_**
+ | _End list of attributes_ |
 
 ## Master Index
 
 Field | Description | Type | Value
 ------|-------------|------|------
 nDatasets | Number of datasets | int
- | **_List of datasets (n=nDatasets)_** |
+ | _List of datasets (n=nDatasets)_ |
 name | dataset name | string
 position | dataset file position | long
 nBytes | size of dataset in bytes | int
- | **_End list of datasets_** |
+ | _End list of datasets_ |
 nGroups | Number of groups | int
- | **_List of groups (n=nGroups)_** |
+ | _List of groups (n=nGroups)_ |
 name | name of group | string
 position | file position of group | int
 nBytes | size of group in bytes | int
- | **_End list of groups_** | 
+ | _End list of groups_ | 
