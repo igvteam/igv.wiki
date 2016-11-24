@@ -75,6 +75,7 @@ start | genomic start position (zero based)| int
  | _List of data end positions.  (n= nPositions)_ |
 end | genomic end position | int
  | _End list_ | 
+nSamples | Number of samples.  Ignored | 
  | _List of data points.  Track order first.  (n= nTracks X nPositions)_ |
 datum | data value for track and position | float
  | _End list_
