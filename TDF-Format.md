@@ -16,7 +16,7 @@ indexPosition | file position of index section | int
 indexSize | size in bytes of index section | int
 headerSize | size in bytes of the remainder of the header section | int
 nWindowFunctions | number of window functions | int
- | **_List of window functions (n = nWindowFunctions)_** |
+ | _List of window functions (n = nWindowFunctions)_ |
 windowFunction | window function name | string | mean median min max percentile2 percentile10 percentile90 percentile98 stddev count density
  | _End list of window functions_ |
 trackType |  | string
