@@ -16,7 +16,7 @@ indexPosition | file position of index section | int
 indexSize | size in bytes of index section | int
 headerSize | size in bytes of the remainder of the header section | int
 nWindowFunctions | number of window functions | int
- | _List of window functions (n = nWindowFunctions)_ |
+ | _List of window functions_ |
 windowFunction | window function name | string | mean median min max percentile2 percentile10 percentile90 percentile98 stddev count density
  | _End list of window functions_ |
 trackType |  | string
@@ -56,7 +56,7 @@ Field | Description | Type | Value
 tileStart | genomic position for start of tile | int
 span | genomic span for each data point | float
 nPositions | Number of genomic positions | int 
- | _List of data start positions.  (n= nPositions)_ |
+ | _List of data start positions_ |
 start | genomic start position (zero based)| int
  | _End list_ | 
  | _List of data points.  Track order first.  (n= nTracks X nPositions)_ |
@@ -80,7 +80,7 @@ nSamples | Number of samples.  Ignored |
 datum | data value for track and position | float
  | _End list_
  | _Optional feature names (type = bedWithName)_
- | _List of data end positions.  (n= nPositions)_ |
+ | _List of feature names (n=nPositions)_ |
 name | feature name | string
  | _End list_ | 
 
@@ -91,17 +91,17 @@ A dataset is a container for tiles of data at a given zoom level.  Tiles are ref
 Field | Description | Type | Value
 ------|-------------|------|------
 nAttributes | Number or attributes | int
- | _List of attributes (n=nAttributes)_|
+ | _List of attributes_|
 key | Attribute key | string
 value | Attribute value | string
- | _End list of attributes_
+ | _End list_
 dataType | _ignored_ | string
 tileWidth | Width of each tile in base pairs | float
 nTiles | Number of tiles | int
- | _List of tile entries (n=nTiles)_ |
+ | _List of tile entriee_ |
 position | File position for start of tile | long
 size | Size of tile in bytes | int
- | _End list of tile entries_ |
+ | _End list_ |
 
 ## Group
 
@@ -110,24 +110,24 @@ A Group is a container of key-value pairs, essentially a dictionary.  A TDF file
 Field | Description | Type | Value
 ------|-------------|------|------
 nAttributes | Number or attributes | int
- | _List of attributes (n=nAttributes)_ |
+ | _List of attributes_ |
 key | Attribute key | string
 value | Attribute value | string
- | _End list of attributes_ |
+ | _End list_ |
 
 ## Master Index
 
 Field | Description | Type | Value
 ------|-------------|------|------
 nDatasets | Number of datasets | int
- | _List of datasets (n=nDatasets)_ |
+ | _List of datasets_ |
 name | dataset name | string
 position | dataset file position | long
 nBytes | size of dataset in bytes | int
- | _End list of datasets_ |
+ | _End list_ |
 nGroups | Number of groups | int
- | _List of groups (n=nGroups)_ |
+ | _List of groups_ |
 name | name of group | string
 position | file position of group | int
 nBytes | size of group in bytes | int
- | _End list of groups_ | 
+ | _End list_ | 
