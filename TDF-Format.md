@@ -107,7 +107,7 @@ size | Size of tile in bytes | int
 
 ## Group
 
-A Group is a container of key-value pairs, essentially a dictionary.  A TDF file can in theory have an arbitrary number of groups referenced from the group index. In practice only a single group, the "root group" with name "/",  has been used.  The root group contains meta-data for the file contents, such as chromosome names and window functions used for zoom summary data.
+A Group is a container of key-value pairs, essentially a dictionary.  A TDF file can in theory have an arbitrary number of groups referenced from the group index.  In practice only a single group, the "root group" with name "/", has been used.  The root group contains meta data and statistics for the file as a whole.  See below for common attributes.
 
 Field | Description | Type | Value
 ------|-------------|------|------
@@ -133,3 +133,23 @@ name | name of group | string
 position | file position of group | int
 nBytes | size of group in bytes | int
  | _End list_ | 
+
+##
+### Root group attributes
+
+TDF files created with igvtools typically include the following attributes in the root group (group name = "/").  The data type for all attributes is "string".
+
+Name | Description
+-----|------------
+2nd Percentile | 2nd percentile value of all data in this file
+10th Percentile | 
+90th Percentile |
+98th Percentile | 
+Maximum |
+Mean |
+Median |
+Minimum |
+chromosomes | Comma delimited list of all chromosomes/contig/sequence names in this file
+maxZoom | The maximum pre-computed zoom level 
+totalCount | For alignment coverage files only - total number of alignments.
+
