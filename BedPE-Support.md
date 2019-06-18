@@ -13,4 +13,10 @@ Rendering
 * Blocks
 
 
+10X files are recognized by looking for the following header line
+``` 
+#chrom1	start1	stop1	chrom2	start2	stop2	name	qual	strand1	strand2	filters	info 
+```
+
+
 
