@@ -19,3 +19,8 @@ igv files locus options
 --version
 --help
 ```
+
+Example -- supply an oAuth token for a Google hosted file
+```
+./igv.sh  -H "Authorization: Bearer <token>" gs://genomics-public-data/platinum-genomes/bam/NA12877_S1.bam
+```
