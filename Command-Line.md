@@ -1,5 +1,8 @@
 
 ```
+igv files locus options
+
+
 -o --preferences
 -b --batch
 -p --port
@@ -10,6 +13,7 @@
 -c --coverageFile
 -n --name
 -l --locus
+-H
 --igvDirectory
 --forceVersion
 --version
