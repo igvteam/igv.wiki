@@ -66,3 +66,15 @@ compressedSequencePath=https://s3.amazonaws.com/igv.broadinstitute.org/genomes/s
     * Replace the "sequencLocation" value with the URL to its location on your server.
     * Delete the line starting with "compressedSequencePath
 
+12. Zip everything in the temp working directory to a new archive.  You can use a "gui" tool to do this, but rename the extension from "zip" to "genome".  From the command line this can be done in 1 step.
+
+```
+zip hg38.genome *
+```
+
+13. Upload the new hg38.genome to your server
+
+14. Edit the genomes.txt file with a plain text editor.  Replace the second column value, ```https://s3.amazonaws.com/igv.org.genomes/hg38/hg38.genome```, to the URL on your server.
+
+
+
