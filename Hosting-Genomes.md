@@ -63,7 +63,7 @@ compressedSequencePath=https://s3.amazonaws.com/igv.broadinstitute.org/genomes/s
 10. Upload the fasta and its index file to your server.  They must be in the same directory.
 
 11. Edit the property.txt file with a plain text editor.  
-    * Replace the "sequencLocation" value with the URL to its location on your server.
+    * Replace the "sequenceLocation" value with the URL to the hg38.fa file on your server.
     * Delete the line starting with "compressedSequencePath
 
 12. Zip everything in the temp working directory to a new archive.  You can use a "gui" tool to do this, but rename the extension from "zip" to "genome".  From the command line this can be done in 1 step.
