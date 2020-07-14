@@ -58,7 +58,7 @@ compressedSequencePath=https://s3.amazonaws.com/igv.broadinstitute.org/genomes/s
 
 9. Download the implied index from the "sequenceLocation".fai
 
-[http://s3.amazonaws.com/igv.broadinstitute.org/genomes/seq/hg38/hg38.fa.fai](http://s3.amazonaws.com/igv.broadinstitute.org/genomes/seq/hg38/hg38.fa.fai)
+[https://s3.amazonaws.com/igv.broadinstitute.org/genomes/seq/hg38/hg38.fa.fai](https://s3.amazonaws.com/igv.broadinstitute.org/genomes/seq/hg38/hg38.fa.fai)
 
 10. Upload the fasta and its index file to your server.  They must be in the same directory.
 
