@@ -2,24 +2,26 @@ Instructions for hosting reference genomes on your own server.
 
 There are many ways to create the required files, this is just one.  In this example we'll host a single genome, human hg38.
 
-* Download the IGV genome list from  [https://s3.amazonaws.com/igv.org.genomes/genomes.txt](https://s3.amazonaws.com/igv.org.genomes/genomes.txt)
+1. Download the IGV genome list from  [https://s3.amazonaws.com/igv.org.genomes/genomes.txt](https://s3.amazonaws.com/igv.org.genomes/genomes.txt)
 
-* Open the downloaded genomes.txt file in a plain text editor and eliminate all lines except the first and the genome(s) of interest.  For this example the file contents should be as shown below.  Note the format is 3-column tab delimited: descriptive name, url to .genome file, and ID.   The ID is arbitrary but for UCSC hosted genomes please use their ID.  This is important for the blat tool, which uses the UCSC blat server.
+2. Open the downloaded genomes.txt file in a plain text editor and eliminate all lines except the first and the genome(s) of interest.  For this example the file contents should be as shown below.  Note the format is 3-column tab delimited: descriptive name, url to .genome file, and ID.   The ID is arbitrary but for UCSC hosted genomes please use their ID.  This is important for the blat tool, which uses the UCSC blat server.
 
 ```
 <Server-Side Genome List>
 Human hg38	https://s3.amazonaws.com/igv.org.genomes/hg38/hg38.genome	hg38
 ```
 
-* Download the ".genome" file from the URL (second field in genomes.txt).  In this example ```https://s3.amazonaws.com/igv.org.genomes/hg38/hg38.genome```.  
-* Move the .genome file to an empty working directory.  This is important for the next steps
+3. Download the ".genome" file from the URL (second field in genomes.txt).  In this example ```https://s3.amazonaws.com/igv.org.genomes/hg38/hg38.genome```.  
 
-* The .genome file is a zip archive, unzip it.  The exact command might vary by platform.
+4. Move the .genome file to an empty working directory.  This is important for the next steps
+
+5. The .genome file is a zip archive, unzip it.  The exact command might vary by platform.
 
 ```
 unzip hg38.genome
 ```
-* Contents of the working directory should now be
+
+Contents of the working directory should now be
 
 ```
 cytoBandIdeo.txt	
@@ -29,13 +31,13 @@ hg38.genome
 property.txt
 ```
 
-* Discard the hg38.genome file
+6. Discard the hg38.genome file
 
 ```
 rm hg38.genome
 ```
 
-* Open or view ('more') the property.txt file
+7. Open or view ('cat') the property.txt file
 
 ```
 fasta=true
@@ -50,11 +52,17 @@ sequenceLocation=http://s3.amazonaws.com/igv.broadinstitute.org/genomes/seq/hg38
 compressedSequencePath=https://s3.amazonaws.com/igv.broadinstitute.org/genomes/seq/hg38/hg38.fa.gz
 ```
 
-* Download the fasta file from the "sequenceLocation" 
+8. Download the fasta file from the "sequenceLocation" 
 
 [https://s3.amazonaws.com/igv.broadinstitute.org/genomes/seq/hg38/hg38.fa](https://s3.amazonaws.com/igv.broadinstitute.org/genomes/seq/hg38/hg38.fa)
 
-* Download the implied index from the "sequenceLocation".fai
+9. Download the implied index from the "sequenceLocation".fai
 
 [http://s3.amazonaws.com/igv.broadinstitute.org/genomes/seq/hg38/hg38.fa.fai](http://s3.amazonaws.com/igv.broadinstitute.org/genomes/seq/hg38/hg38.fa.fai)
+
+10. Upload the fasta and its index file to your server.  They must be in the same directory.
+
+11. Edit the property.txt file with a plain text editor.  
+    * Replace the "sequencLocation" value with the URL to its location on your server.
+    * Delete the line starting with "compressedSequencePath
 
