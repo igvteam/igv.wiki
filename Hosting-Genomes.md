@@ -19,3 +19,42 @@ Human hg38	https://s3.amazonaws.com/igv.org.genomes/hg38/hg38.genome	hg38
 ```
 unzip hg38.genome
 ```
+* Contents of the working directory should now be
+
+```
+cytoBandIdeo.txt	
+hg38_alias.tab		
+refGene.txt
+hg38.genome		
+property.txt
+```
+
+* Discard the hg38.genome file
+
+```
+rm hg38.genome
+```
+
+* Open or view ('more') the property.txt file
+
+```
+fasta=true
+fastaDirectory=false
+ordered=true
+id=hg38
+name=Human (hg38)
+cytobandFile=cytoBandIdeo.txt
+geneFile=refGene.txt
+chrAliasFile=hg38_alias.tab
+sequenceLocation=http://s3.amazonaws.com/igv.broadinstitute.org/genomes/seq/hg38/hg38.fa
+compressedSequencePath=https://s3.amazonaws.com/igv.broadinstitute.org/genomes/seq/hg38/hg38.fa.gz
+```
+
+* Download the fasta file from the "sequenceLocation" 
+
+[https://s3.amazonaws.com/igv.broadinstitute.org/genomes/seq/hg38/hg38.fa](https://s3.amazonaws.com/igv.broadinstitute.org/genomes/seq/hg38/hg38.fa)
+
+* Download the implied index from the "sequenceLocation".fai
+
+[http://s3.amazonaws.com/igv.broadinstitute.org/genomes/seq/hg38/hg38.fa.fai](http://s3.amazonaws.com/igv.broadinstitute.org/genomes/seq/hg38/hg38.fa.fai)
+
