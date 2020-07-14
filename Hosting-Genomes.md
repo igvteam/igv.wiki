@@ -76,5 +76,14 @@ zip hg38.genome *
 
 14. Edit the genomes.txt file with a plain text editor.  Replace the second column value, ```https://s3.amazonaws.com/igv.org.genomes/hg38/hg38.genome```, to the URL on your server.
 
+15. Upload the modified ```genomes.txt``` to your server.
+
+15. Start IGV.
+    * Select View > Preferences > Advanced
+    * Set the Genome server URL to the url to your ```genomes.txt``` file. 
+    * Click ```Save```
+
+16. Shutdown IGV.  Upon restart your hosted genome list should be available.  
+
 
 
