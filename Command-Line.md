@@ -1,6 +1,6 @@
 # Command Line Options
 
-``` igv.sh [_flags_] [file]```
+``` igv.sh [flags] [file]```
 
 ## flags
 
