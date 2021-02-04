@@ -2,13 +2,13 @@
 Command	| Parameters | Description
 ------- | ----------- | ----------
 collapse | trackName | 	Collapses a given track. trackName is optional, if it is not supplied all tracks are collapsed.
-colorBy | option | Sets the "color by" option for alignment tracks.
+colorBy | option tagName | Sets the "color by" option for alignment tracks.  For option "TAG" also specify the tag name.
 echo	| | Writes "echo" back to the response, primarily for testing port connections.
 exit	| | Exit (close) the IGV application.
 expand | trackName |	Expands a given trackName. trackName is optional, however, and if it is not supplied all tracks are expanded.
 genome | genomeIdOrPath |	Selects a genome by id, or loads a genome (or indexed fasta) from the supplied path.
 goto | locus or listOfLoci |	| Scrolls to a single locus or a space-delimited list of loci. If a list is provided, these loci will be displayed in a split screen view.  Use any syntax that is valid in the IGV search box.  
-group |  option |	Alignment tracks only.   Group alignments by the specified option.  See below for valid option values.
+group |  option tagName |	Alignment tracks only.   Group alignments by the specified option.  See below for valid option values.  For option "TAG" also specify the tag name.
 load |  file |	Loads data or session files.  Specify a comma-delimited list of full paths or URLs. To explicitly specify a path to an index file use the optional "index=" parameter.  load foo.bam index=bar.bai
 maxPanelHeight | height | 	Sets the number of vertical pixels (height) of each panel to include in image. Images created from a port command or batch script are not limited to the data visible on the screen. Stated another way, images can include the entire panel not just the portion visible in the scrollable screen area. The default value for this setting is 1000, increase it to see more data, decrease it to create smaller images.  To capture the exact area visible on the screen set this value to -1.
 new | |	Create a new session. Unloads all tracks except the default genome annotations.
