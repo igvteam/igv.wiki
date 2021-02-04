@@ -19,7 +19,7 @@ snapshot | filename	| Saves a snapshot of the IGV window to an image file.  If f
 sort | option locus | Sorts alignment or segmented copy number tracks.  See below for valid option values.  If supplied,  the locus option can define a single position, or a range.  If absent sorting will be perfomed based on the region in view, or the center position of the region in view, depending on the option.
 squish | trackName | 	Squish a given trackName. trackName is optional, and if it is not supplied all annotation tracks are squished.
 viewaspairs | trackName | 	Set the display mode for an alignment track to "View as pairs".  trackName is optional.
-preference|  key value | 	Temporarily set the preference named key to the specified value. This preference only lasts until IGV is shut down.
+preference|  key value | 	Temporarily set the preference named key to the specified value. This preference only lasts until IGV is shut down.  The complete set of preference keys are listed [here](https://raw.githubusercontent.com/igvteam/igv/master/src/main/resources/org/broad/igv/prefs/preferences.tab).
 
 ### Group option values
 
