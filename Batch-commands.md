@@ -3,7 +3,7 @@ Command	| Parameters | Description
 ------- | ----------- | ----------
 collapse | trackName | 	Collapses a given trackName. trackName is optional, however, and if it is not supplied all tracks are collapsed.
 colorBy | option | Sets the "color by" option for alignment tracks.
-echo	| | Writes "echo" back to the response.  (Primarily for testing)
+echo	| | Writes "echo" back to the response, primarily for testing port connections.
 exit	| | Exit (close) the IGV application.
 expand | trackName |	Expands a given trackName. trackName is optional, however, and if it is not supplied all tracks are expanded.
 genome | genomeIdOrPath |	Selects a genome by id, or loads a genome (or indexed fasta) from the supplied path.
