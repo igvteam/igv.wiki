@@ -1,7 +1,7 @@
 
 Command	| Parameters | Description
 ------- | ----------- | ----------
-collapse | trackName | 	Collapses a given trackName. trackName is optional, however, and if it is not supplied all tracks are collapsed.
+collapse | trackName | 	Collapses a given track. trackName is optional, if it is not supplied all tracks are collapsed.
 colorBy | option | Sets the "color by" option for alignment tracks.
 echo	| | Writes "echo" back to the response, primarily for testing port connections.
 exit	| | Exit (close) the IGV application.
