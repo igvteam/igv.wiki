@@ -22,23 +22,43 @@ sort | option locus | Sorts alignment or segmented copy number tracks.  See belo
 squish | trackName | 	Squish a given trackName. trackName is optional, and if it is not supplied all annotation tracks are squished.
 viewaspairs | trackName | 	Set the display mode for an alignment track to "View as pairs".  trackName is optional.
 
+### ColorBy option values
+
+* BISULFITE
+* FIRST_OF_PAIR_STRAND
+* INSERT_SIZE
+* LIBRARY
+* LINK_STRAND
+* MAPPED_SIZE
+* MOVIE
+* NOMESEQ
+* NONE
+* PAIR_ORIENTATION
+* READ_GROUP
+* READ_STRAND
+* SAMPLE
+* TAG
+* UNEXPECTED_PAIR
+* YC_TAG
+* ZMW
+
 ### Group option values
 
-* STRAND
-* SAMPLE
-* READ_GROUP
-* LIBRARY
-* FIRST_OF_PAIR_STRAND
-* TAG
-* PAIR_ORIENTATION
-* MATE_CHROMOSOME
-* SUPPLEMENTARY
-* MOVIE
-* ZMW
-* HAPLOTYPE
-* READ_ORDER
-* NONE
 * BASE_AT_POS <locus>
+* FIRST_OF_PAIR_STRAND
+* HAPLOTYPE
+* LIBRARY
+* MATE_CHROMOSOME
+* MOVIE
+* NONE
+* PAIR_ORIENTATION
+* READ_GROUP
+* READ_ORDER
+* SAMPLE
+* STRAND
+* SUPPLEMENTARY
+* TAG
+* ZMW
 
 ### Sort option values
 
@@ -49,14 +69,14 @@ viewaspairs | trackName | 	Set the display mode for an alignment track to "View 
 
 #### Alignments
 
-* POSITION
-* STRAND
 * BASE 
-* QUALITY
-* SAMPLE
-* READGROUP
-* INSERSTSIZE
 * FIRSTOFPAIRSTRAND
+* INSERSTSIZE
 * MATECHR
+* POSITION
+* QUALITY
+* READGROUP
 * READORDER
 * READNAME
+* SAMPLE
+* STRAND
