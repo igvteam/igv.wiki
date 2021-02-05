@@ -52,8 +52,10 @@ viewaspairs | trackName | 	Set the display mode for an alignment track to "View 
 * MOVIE
 * NONE
 * PAIR_ORIENTATION
+* PHASE
 * READ_GROUP
 * READ_ORDER
+* REFERENCE_CONCORDANCE
 * SAMPLE
 * STRAND
 * SUPPLEMENTARY
