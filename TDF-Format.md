@@ -1,4 +1,6 @@
-The ".tdf" file format is an indexed, compressed file format to support the display of numeric data.  It was developed simultaneously with, and is similar in purpose, to the UCSC "bigWig" format. TDF files are created with igvtools.  Input formats include wig and bedgraph as well as the IGV specific ".igv" and ".cn" formats.  TDF files representing alignment coverage can also be created directly from .bam files using igvtools.
+The ".tdf" file format is an indexed, compressed file format to support the display of numeric data.  It was developed simultaneously with, and is similar in purpose, to the UCSC "bigWig" format. For must use cases we now recommend the "bigWig" format is it is widely used across many tools, while "tdf" is limited in use to IGV. 
+
+TDF files are created with igvtools.  Input formats include wig and bedgraph as well as the IGV specific ".igv" and ".cn" formats.  TDF files representing alignment coverage can also be created directly from .bam files using igvtools.
 
 ## General layout  
 Header  
