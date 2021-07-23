@@ -1,6 +1,6 @@
 IGV supports on-the-fly alignment of short sequences by making use of a Blat webservice.  By default a public service hosted at UCSC is used, and Blat support is limited to genomes derived from UCSC's hosted set.  This can be customized in the advanced preferences to use another Blat service, or a locally executable command line program returning Blat like results.
 
-To change the default blat service,  open the advanced preferences in IGV by selecting View > Preferences > Advanced tab, and edit the "Blat url".  The value is a string template with placeholders for the sequence and genome (blat database) id:  ```$SEQUENCE``` and ```$DB```.  These values are substituted at runtime.  The default value is
+To change the default blat service,  open the advanced preferences in IGV by selecting View > Preferences > Advanced tab, and edit the "Blat url".  The value is a string template with placeholders for the sequence and genome ID:  ```$SEQUENCE``` and ```$DB```.  These values are substituted at runtime.  The default value is
 
 ```
 https://genome.ucsc.edu/cgi-bin/hgBlat?userSeq=$SEQUENCE&type=DNA&db=$DB&output=json
