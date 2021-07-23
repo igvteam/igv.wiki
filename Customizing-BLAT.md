@@ -25,5 +25,23 @@ Output from the webservice or command line program should be JSON containing a "
 
 An example of configuring a command line Blat shell script, written for Linux and Mac systems, is given below.  This script takes the sequence and database ID as arguments, and simply calls the UCSC service reference above with output diverted to STDOUT.
 
+The script, testBlat.sh
+
+```bash
+#!/bin/bash
+wget -q -O - --no-check-certificate "https://genome.ucsc.edu/cgi-bin/hgBlat?userSeq=$1&type=DNA&db=$2&output=json"
+```
+
+IGV preferences setting
+
+```
+testBlat.sh $SEQUENCE $DB
+```
+
+
+
+
+
+
 
 
