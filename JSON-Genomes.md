@@ -17,11 +17,9 @@ In the example below an annotation file containing protein coding genes from Gen
   "tracks": [
     {
       "name": "Refseq Genes",
-      "format": "refgene",
-      "url": "https://hgdownload.soe.ucsc.edu/goldenPath/hg19/database/ncbiRefSeq.txt.gz",
+      "url": "https://hgdownload.soe.ucsc.edu/goldenPath/hg19/database/ncbiRefSeq.txt.gz"
     },
     {
-      "format": "gtf",
       "url": "https://s3.amazonaws.com/igv.org.genomes/hg19/gencode.v24.genes.gtf.gz",
       "hidden": true
     }
