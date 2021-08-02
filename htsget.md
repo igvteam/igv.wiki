@@ -6,6 +6,6 @@ igv.js supports the [htsget protocol](http://samtools.github.io/hts-specs/htsget
 
 ### Examples
 
-Alignments:  https://htsget.ga4gh.org/reads/giab.NA12878.NIST7086.1
+hg38 Alignments:  https://htsget.ga4gh.org/reads/giab.NA12878.NIST7086.1
 
-Variants: https://htsget.ga4gh.org/variants/giab.NA12878',
+hg38 Variants: https://htsget.ga4gh.org/variants/giab.NA12878',
