@@ -1,4 +1,15 @@
-### Example
+As of release 2.11.0 reference genomes can be specified and loaded as JSON files.  The previous ".genome" format is now considered deprecated.  The format is a subset of the "reference" object description from [igv.js](https://github.com/igvteam/igv.js/wiki/Reference-Genome).  For IGV use required properties include id, name, fastaURL, and indexURL.  All other properties are optional.  An example of a complete json description for the GRCh38 assembly is given below.
+
+Key differences with respect to the ".genome" format are
+
+* Annotation, cytoband, and alias files are include by reference, rather than packed into a zip archive.
+* There can be any number of annotation tracks associated with the genome.  
+* Annotation track files can be indexed.
+* Annotation tracks can be marked "hidden".  This can be used for loading named annotations for the purpose of searching for loci by name, without creating a visible track.  A common use case is allow indexing (which negates searching) a large annotation track for visualization, while loading a reduced set of annotations for searching.
+
+Fields ending with "url" can contain local file paths.  These paths can be absolute or relative to the location of the genome (.json) file.
+
+### Example -- Human GRCh38 with 2 annotation tracks
 
 ```json
 {
@@ -38,7 +49,13 @@
     {
       "name": "Refseq Genes",
       "format": "refgene",
-      "url": "https://hgdownload.soe.ucsc.edu/goldenPath/hg38/database/ncbiRefSeq.txt.gz"
+      "url": "https://s3.amazonaws.com/igv.org.genomes/hg38/ncbiRefSeq.sorted.txt.gz",
+      "indexURL": "https://s3.amazonaws.com/igv.org.genomes/hg38/ncbiRefSeq.sorted.txt.gz.tbi"
+    },
+    {
+      "name": "Gencode v24 genes",
+      "format": "gtf"
+      "url": "https://s3.amazonaws.com/igv.org.genomes/hg19/gencode.v24.genes.gtf.gz"
     }
   ]
 }
@@ -62,7 +79,8 @@ hg19_local_annotations.json
     {
       "name": "Gencode v24 genes",
       "url": "chr22.genes.gtf.gz"
-    }
+    },
+
   ]
 }
 ```
