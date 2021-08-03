@@ -54,7 +54,7 @@ Fields ending with "url" can contain local file paths.  These paths can be absol
     },
     {
       "name": "Gencode v24 genes",
-      "format": "gtf"
+      "format": "gtf",
       "url": "https://s3.amazonaws.com/igv.org.genomes/hg19/gencode.v24.genes.gtf.gz"
     }
   ]
