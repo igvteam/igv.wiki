@@ -14,7 +14,8 @@ maxPanelHeight | height | 	Sets the number of vertical pixels (height) of each p
 new | |	Create a new session. Unloads all tracks except the default genome annotations.
 preference|  key value | 	Temporarily set the preference named key to the specified value. This preference only lasts until IGV is shut down. The complete set of preference keys are listed in the file "preferences.tab" [here](https://raw.githubusercontent.com/igvteam/igv/master/src/main/resources/org/broad/igv/prefs/preferences.tab).  The first column is the key, the third column is the value type.  For ```select``` value types the permitted values follow as a list delimited by the character "\|".
 region | chr start end	| Defines a region of interest bounded by the two loci (e.g., region chr1 100 200).
-setLogScale  
+setLogScale  | trackName | Optionally specify a track
+setDataRange |rangeString trackName | Set the data range (scale) for all numeric tracks, or if a trackName is specified a specific track.  rangeString is either a 2 comma delimited list for min,max.  As of release 2.11.0 'auto' can be used for rangeString, which will set the track(s) to autoscale.
 setSleepInterval|  ms |	Sets a delay (sleep) time in milliseconds.  The sleep interval is invoked between successive commands.
 snapshotDirectory | path	| Sets the directory in which to write images.
 snapshot | filename	| Saves a snapshot of the IGV window to an image file.  If filename is omitted, writes a PNG file with a filename generated based on the locus.  If filename is specified, the filename extension determines the image file format, which must be either .png or .svg.
