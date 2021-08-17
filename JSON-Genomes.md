@@ -1,4 +1,4 @@
-As of release 2.11.0 reference genomes can be specified and loaded as JSON files.  The previous ".genome" format is now considered deprecated.  The format is a subset of the "reference" object description from [igv.js](https://github.com/igvteam/igv.js/wiki/Reference-Genome).  For IGV use required properties include id, name, fastaURL, and indexURL.  All other properties are optional.  An example of a complete json description for the GRCh38 assembly is given below.
+As of release 2.11.0 reference genomes can be specified and loaded as JSON files.  The previous ".genome" format is now considered deprecated.  The format is a json form of the "reference" object description from igv.js, described [here](https://github.com/igvteam/igv.js/wiki/Reference-Genome).  For IGV use required properties include id, name, and fastaURL.  All other properties are optional.  An example of a complete json description for the GRCh38 assembly is given below.
 
 Key differences with respect to the ".genome" format are
 
