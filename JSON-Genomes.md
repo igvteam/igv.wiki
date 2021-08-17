@@ -2,7 +2,7 @@ As of release 2.11.0 reference genomes can be specified and loaded as JSON files
 
 Key differences with respect to the ".genome" format are
 
-* Annotation, cytoband, and alias files are include by reference, rather than packed into a zip archive.
+* Annotation, cytoband, and alias files are specified by URL or path, rather than packed into a zip archive.
 * There can be any number of annotation tracks associated with the genome.  
 * Annotation track files can be indexed.
 * Annotation tracks can be marked "hidden".  This can be used for loading named annotations for the purpose of searching for loci by name, without creating a visible track.  A common use case is allow indexing (which negates searching) a large annotation track for visualization, while loading a reduced set of annotations for searching.
