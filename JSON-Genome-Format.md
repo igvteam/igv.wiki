@@ -11,6 +11,8 @@ Fields ending with "url" can contain local file paths.  These paths can be absol
 
 ### Example -- Human GRCh38 with 2 annotation tracks
 
+**Required fields are "id", "name", "fastaURL", and "indexURL".   All other fields are optional.**
+
 ```json
 {
   "id": "hg38",
