@@ -17,7 +17,6 @@ region | chr start end	| Defines a region of interest bounded by the two loci (e
 saveSession  | filename | Save the current session. It is recommended that a full path be used for filename.  IGV release 2.11.1 |
 setAltColor | colorString trackName | Set the track "altColor", used for negative values in a wig track or negative strand features.  See description of setColor below.   IGV release 2.11.1 |
 setColor | colorString trackName | Set the track color.  colorString can be a comma delimited rgb string with components in the range 0-255, for example ```255,0,0```, or a hex color string, for example ```FF0000```.   IGV release 2.11.1 |
-
 setLogScale  | trackName | Optionally specify a track
 setDataRange |rangeString trackName | Set the data range (scale) for all numeric tracks, or if a trackName is specified a specific track.  rangeString is either a 2 comma delimited list for min,max.  As of release 2.11.0 'auto' can be used for rangeString, which will set the track(s) to autoscale.
 setSleepInterval|  ms |	Sets a delay (sleep) time in milliseconds.  The sleep interval is invoked between successive commands.
