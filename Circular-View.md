@@ -6,4 +6,14 @@
 * Windows [IGV JBrowse CircularView Setup 0.1.0.exe](https://igv.org/downloads/circview/IGV%20JBrowse%20CircularView%20Setup%200.1.0.exe)
 * Linux [IGV JBrowse CircularView-0.1.0.AppImage](https://igv.org/downloads/circview/IGV%20JBrowse%20CircularView-0.1.0.AppImage)
 
-2. Install the [development version of IGV](https://software.broadinstitute.org/software/igv/download_snapshot)
+2. Install the [development snapshot version of IGV](https://software.broadinstitute.org/software/igv/download_snapshot)
+
+3. Start IGV, open preferences ("View > Preferences > Advanced tab), and check "Enable circview"
+
+4. Load one of the supported file types (see below).  Features can be added to the circular view from the track menus as follows.
+
+    * VCF -- "Add SVs to Circular View":  Adds chords to the circular view for all variants in view that have info fields "CHR2" and "END". These fields are commonly added by Structural Variant callers.
+
+    * Interact tracks (BedPE and Interact) -- "Add features to Circular View":  Add chords to the circular view for all features in view.
+
+    * Alignment tracks -- Two menu items,  "Add discordant pairs to Circular View" and "Add split reads to Circular View" 
