@@ -1,3 +1,5 @@
+This page describes integration with the IGV electron wrapper of the JBrowse Circular View component.  The wrapper provides 2-way communication between IGV and the circular view for exploring structural variants and other long-distance interactions.  The view works with VCFs encoding structural variants,  bedPE and "interact" tracks, and paired end and split-read alignments.
+
 
 
 1. Download and install the IGV JBrowse CircularView app
