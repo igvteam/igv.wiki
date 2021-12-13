@@ -12,10 +12,21 @@ This page describes integration with the IGV electron wrapper of the JBrowse Cir
 
 3. Start IGV, open preferences ("View > Preferences > Advanced tab), and check "Enable circview"
 
-4. Load one of the supported file types (see below).  Features can be added to the circular view from the track menus as follows.
+4. Load one of the supported file types (see below).  Features can be added to the circular view from the track menus
 
-    * Variant tracks (VCF):  "Add SVs to Circular View":  Adds chords to the circular view for all variants in view that have info fields "CHR2" and "END". These fields are commonly added by Structural Variant callers.
+    * Variant tracks (VCF):  
 
-    * Interact tracks (BEDPE and INTERACT): "Add features to Circular View":  Add chords to the circular view for all features in view.
+        *  **Add SVs to Circular View**  - adds chords to the circular view for all variants in view that have info fields "CHR2" and "END". These fields are commonly added by Structural Variant callers.
 
-    * Alignment tracks (BAM and CRAM) Two menu items,  "Add discordant pairs to Circular View" and "Add split reads to Circular View" 
+    * Interact tracks (BEDPE and INTERACT): 
+
+        * **Add features to Circular View** -  Add chords to the circular view for all features in view.
+
+    * Alignment tracks (BAM and CRAM) 
+
+        * **Add discordant pairs to Circular View** - Add chords representing pairs separated by greater distance than expected, or on separate chromosomes.
+
+        * **Add split reads to Circular View** - Add chords representing split reads.
+
+5. Clicking on chords in the circular view displays both ends of chords in IGV split screen mode.
+
