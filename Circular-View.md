@@ -14,8 +14,8 @@ This page describes integration with the IGV electron wrapper of the JBrowse Cir
 
 4. Load one of the supported file types (see below).  Features can be added to the circular view from the track menus as follows.
 
-    * VCF -- "Add SVs to Circular View":  Adds chords to the circular view for all variants in view that have info fields "CHR2" and "END". These fields are commonly added by Structural Variant callers.
+    * Variant tracks (VCF):  "Add SVs to Circular View":  Adds chords to the circular view for all variants in view that have info fields "CHR2" and "END". These fields are commonly added by Structural Variant callers.
 
-    * Interact tracks (BedPE and Interact) -- "Add features to Circular View":  Add chords to the circular view for all features in view.
+    * Interact tracks (BEDPE and INTERACT): "Add features to Circular View":  Add chords to the circular view for all features in view.
 
-    * Alignment tracks -- Two menu items,  "Add discordant pairs to Circular View" and "Add split reads to Circular View" 
+    * Alignment tracks (BAM and CRAM) Two menu items,  "Add discordant pairs to Circular View" and "Add split reads to Circular View" 
