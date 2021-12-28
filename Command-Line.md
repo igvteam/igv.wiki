@@ -25,6 +25,8 @@
 
 -H --header   HTTP header to include with all data requests
 
+-v --verbose  Log to console.err, in addition to igv.log.  From release 2.12.0.  Previously this was the default behavior.
+
 --igvDirectory    Full path to the igv directory (defaults to <user home>/igv
 
 --version    Print the igv version to stdout
