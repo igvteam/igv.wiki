@@ -21,6 +21,8 @@ setAltColor | colorString trackName | Set the track "altColor", used for negativ
 setColor | colorString trackName | Set the track color.  colorString can be a comma delimited rgb string with components in the range 0-255, for example ```255,0,0```, or a hex color string, for example ```FF0000```.   IGV release 2.11.1 |
 setDataRange |rangeString trackName | Set the data range (scale) for all numeric tracks, or if a trackName is specified a specific track.  rangeString is either a 2 comma delimited list for min,max.  As of release 2.11.0 'auto' can be used for rangeString, which will set the track(s) to autoscale.
 setLogScale  | true/false trackName | Set the data scale to log (true) or linear (false).  Optionally specify a track, if no track is specified all numeric tracks will be set.
+setSequenceStrand | + / - | Set the sequence strand to positive (+) or negative (-).  Note this does not reverse the direction left-right. |
+setSequenceShowTranslation | true / false | Show or hide the 3-frame translation rows of the sequence track. |
 setSleepInterval|  ms |	Sets a delay (sleep) time in milliseconds.  The sleep interval is invoked between successive commands.
 setTrackHeight | height trackName | Set the specified track's height in integer units.  trackName is required.
 snapshotDirectory | path	| Sets the directory in which to write images.
