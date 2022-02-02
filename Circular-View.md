@@ -36,10 +36,27 @@ Data courtesy of the [Schatz Lab](http://schatz-lab.org/publications/SKBR3/).   
 
 PacBio long read analysis
 
-Load the following session from the menu item **File > Load from URL**,  or [click to load](http://localhost:60151/load?file=https://raw.githubusercontent.com/igvteam/igv/master/test/sessions/circview/schatz_skbr3_longreads.xml)
+Start IGV
+
+Start Circular View app
+
+Verify the Circular View is enabled in View > Preferences > Advanced tab.
+
+Load the following session from the menu item **File > Load from URL**.  Note this is an unusually large and deep coverage long read file and initial loading can take up to 20 seconds.
 
 ```
 https://raw.githubusercontent.com/igvteam/igv/master/test/sessions/circview/schatz_skbr3_longreads.xml
 ```
+
+Jump to gene "NEMF". (type NEMF in the locus / search box and click "Go").
+
+Right click over alignments and select "Add Split Reads to Circular View".  You should now see arcs representing split reads from the region of NEMF in the circular view.
+
+Click on of the arcs to chromosome 17 to see both regions in IGV.
+
+Right click over the reads for the rightmost panel (chr 17 region) and select "Add Split reads to Circular View"
+
+
+
 
 
