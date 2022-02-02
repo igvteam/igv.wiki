@@ -25,7 +25,7 @@ This page describes integration of IGV desktop with the IGV-JBrowse CircularView
 
         * **Add Split Reads to Circular View** - Add chords representing split reads.
 
-4. Clicking on chords in the circular view displays both ends of chords in IGV split screen mode.
+4. Click on chords in the circular view to display both ends in IGV split screen mode.
 
 ## Examples
 
