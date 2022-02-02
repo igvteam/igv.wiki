@@ -7,7 +7,7 @@ This page describes integration of IGV desktop with the IGV-JBrowse Circular Vie
     * MacOS [IGV JBrowse CircularView-0.1.0.dmg](https://igv.org/downloads/circview/IGV%20JBrowse%20CircularView-0.1.0.dmg)
     * Windows [IGV JBrowse CircularView Setup 0.1.0.exe](https://igv.org/downloads/circview/IGV%20JBrowse%20CircularView%20Setup%200.1.0.exe)
     * Linux 
-        * [IGV JBrowse CircularView-0.1.0.AppImage](https://igv.org/downloads/circview/IGV%20JBrowse%20CircularView-0.1.0.AppImage)
+        * [IGV JBrowse CircularView-0.1.0.AppImage](https://igv.org/downloads/circview/IGV%20JBrowse%20CircularView-0.1.0.AppImage)    _Note: mustchmod+x after downloading_.
         * [igv-jbrowse-circularview-0.1.0.x86_64.rpm](https://igv.org/downloads/circview/igv-jbrowse-circularview-0.1.0.x86_64.rpm)
         * [igv-jbrowse-circularview_0.1.0_amd64.deb](https://igv.org/downloads/circview/igv-jbrowse-circularview_0.1.0_amd64.deb)
 
@@ -85,4 +85,10 @@ https://raw.githubusercontent.com/igvteam/igv/master/test/sessions/circview/scha
 1. Click on the arcs to chromosome 17 to see both regions in IGV.
 
 1. Right click over the reads for the rightmost panel (chr 17 region) and select "Add Discordant Pairs to Circular View"
+
+### Chromatin Interactions
+
+Data courtesy of [The Wei Lab](https://www.jax.org/research-and-faculty/research-labs/the-wei-lab)
+
+Reference:  Oncogenic extrachromosomal DNA functions as mobile enhancers to globally amplify chromosomal transcription. Zhu et al (2021) [Cancer Cell](https://doi.org/10.1016/j.ccell.2021.03.006)
 
