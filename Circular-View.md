@@ -48,15 +48,38 @@ Data courtesy of the [Schatz Lab](http://schatz-lab.org/publications/SKBR3/).   
 https://raw.githubusercontent.com/igvteam/igv/master/test/sessions/circview/schatz_skbr3_longreads.xml
 ```
 
-5. Jump to gene "NEMF". (type NEMF in the locus / search box and click "Go").
+5. Right click over the "Sniffles variants" track and select "Add SVs to Circular View"
+
+5. Click "Clear All" from the Circular View app
+
+5. From IGV jump to gene "NEMF". (type NEMF in the IGV locus / search box and click "Go").
 
 1. Right click over alignments and select "Add Split Reads to Circular View".  You should now see arcs representing split reads from the region of NEMF in the circular view.
 
-1. Click on of the arcs to chromosome 17 to see both regions in IGV.
+1. Click on one of the arcs to chromosome 17 to see both regions in IGV.
 
-1. Right click over the reads for the rightmost panel (chr 17 region) and select "Add Split reads to Circular View"
-
-
+1. Right click over the reads for the rightmost panel (chr 17 region) and select "Add Split Reads to Circular View"
 
 
+#### Illumina analysis
+
+1. Start IGV
+
+1. Start Circular View app
+
+1. Verify the Circular View is enabled in View > Preferences > Advanced tab.
+
+1. Load the following session from the menu item **File > Load from URL**.  Note this is an unusually large and deep coverage long read file and initial loading can take up to 20 seconds.
+
+```
+https://raw.githubusercontent.com/igvteam/igv/master/test/sessions/circview/schatz_paired-end.xml
+```
+
+5. Jump to gene "NEMF". (type NEMF in the locus / search box and click "Go").
+
+1. Right click over the "Delly SVs" track and select "Add SVs to Circular View".
+
+1. Click on the arcs to chromosome 17 to see both regions in IGV.
+
+1. Right click over the reads for the rightmost panel (chr 17 region) and select "Add Discordant Pairs to Circular View"
 
