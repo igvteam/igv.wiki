@@ -1,18 +1,16 @@
-This page describes integration with the IGV electron wrapper of the JBrowse Circular View component.  The wrapper provides 2-way communication between IGV and the circular view for exploring structural variants and other long-distance interactions.  The view works with VCFs encoding structural variants,  bedPE and "interact" tracks, and paired end and split-read alignments.
+This page describes integration of IGV desktop with the IGV-JBrowse Circular View application, a wrapper around the JBrowse circular view component, for exploring structural variants and other long-distance interactions.  The view works with VCFs encoding structural variants,  bedPE and "interact" tracks, and paired end and split-read alignments.
 
+## Quick Start
 
+1. Download and install the IGV JBrowse CircularView app for your platform 
 
-1. Download and install the IGV JBrowse CircularView app
+    * MacOS [IGV JBrowse CircularView-0.1.0.dmg](https://igv.org/downloads/circview/IGV%20JBrowse%20CircularView-0.1.0.dmg)
+    * Windows [IGV JBrowse CircularView Setup 0.1.0.exe](https://igv.org/downloads/circview/IGV%20JBrowse%20CircularView%20Setup%200.1.0.exe)
+    * Linux [IGV JBrowse CircularView-0.1.0.AppImage](https://igv.org/downloads/circview/IGV%20JBrowse%20CircularView-0.1.0.AppImage)
 
-* MacOS [IGV JBrowse CircularView-0.1.0.dmg](https://igv.org/downloads/circview/IGV%20JBrowse%20CircularView-0.1.0.dmg)
-* Windows [IGV JBrowse CircularView Setup 0.1.0.exe](https://igv.org/downloads/circview/IGV%20JBrowse%20CircularView%20Setup%200.1.0.exe)
-* Linux [IGV JBrowse CircularView-0.1.0.AppImage](https://igv.org/downloads/circview/IGV%20JBrowse%20CircularView-0.1.0.AppImage)
+2. Start IGV, open preferences ("View > Preferences > Advanced tab), and check "Enable circview"
 
-2. Install the [development snapshot version of IGV](https://software.broadinstitute.org/software/igv/download_snapshot)
-
-3. Start IGV, open preferences ("View > Preferences > Advanced tab), and check "Enable circview"
-
-4. Load one of the supported file types (see below).  Features can be added to the circular view from the track menus
+3. Load one of the supported file types (see below).  Features can be added to the circular view from the track menus
 
     * Variant tracks (VCF):  
 
@@ -28,5 +26,9 @@ This page describes integration with the IGV electron wrapper of the JBrowse Cir
 
         * **Add split reads to Circular View** - Add chords representing split reads.
 
-5. Clicking on chords in the circular view displays both ends of chords in IGV split screen mode.
+4. Clicking on chords in the circular view displays both ends of chords in IGV split screen mode.
+
+## Examples
+
+
 
