@@ -21,13 +21,13 @@ This page describes integration of IGV desktop with the IGV-JBrowse Circular Vie
 
     * Interact tracks (BEDPE and INTERACT): 
 
-        * **Add features to Circular View** -  Add chords to the circular view for all features in view.
+        * **Add Pairs to Circular View** -  Add chords to the circular view for all features in view.
 
     * Alignment tracks (BAM and CRAM) 
 
-        * **Add discordant pairs to Circular View** - Add chords representing pairs separated by > 10 KB, or on separate chromosomes.
+        * **Add Discordant Pairs to Circular View** - Add chords representing pairs separated by > 10 KB, or on separate chromosomes.
 
-        * **Add split reads to Circular View** - Add chords representing split reads.
+        * **Add Split Reads to Circular View** - Add chords representing split reads.
 
 4. Clicking on chords in the circular view displays both ends of chords in IGV split screen mode.
 
