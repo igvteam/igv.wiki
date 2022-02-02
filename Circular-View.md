@@ -11,7 +11,7 @@ This page describes integration of IGV desktop with the IGV-JBrowse CircularView
         * [igv-jbrowse-circularview-0.1.0.x86_64.rpm](https://igv.org/downloads/circview/igv-jbrowse-circularview-0.1.0.x86_64.rpm)
         * [igv-jbrowse-circularview_0.1.0_amd64.deb](https://igv.org/downloads/circview/igv-jbrowse-circularview_0.1.0_amd64.deb)
 
-2. Start IGV, open preferences ("View > Preferences > Advanced tab), and check "Enable circview"
+2. Start IGV, open preferences ("View > Preferences > Advanced tab), and check "Enable Circview"
 
 3. Load one of the supported file types (see below).  Features can be added to the circular view from the track menus
 
