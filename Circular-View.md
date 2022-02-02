@@ -22,7 +22,7 @@ This page describes integration of IGV desktop with the IGV-JBrowse Circular Vie
 
     * Alignment tracks (BAM and CRAM) 
 
-        * **Add discordant pairs to Circular View** - Add chords representing pairs separated by greater distance than expected, or on separate chromosomes.
+        * **Add discordant pairs to Circular View** - Add chords representing pairs separated by > 10 KB, or on separate chromosomes.
 
         * **Add split reads to Circular View** - Add chords representing split reads.
 
