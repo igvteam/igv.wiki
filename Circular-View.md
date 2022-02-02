@@ -72,7 +72,7 @@ https://raw.githubusercontent.com/igvteam/igv/master/test/sessions/circview/scha
 
 1. Verify the Circular View is enabled in View > Preferences > Advanced tab.
 
-1. Load the following session from the menu item **File > Load from URL**.  Note this is an unusually large and deep coverage long read file and initial loading can take up to 20 seconds.
+1. Load the following session from the menu item **File > Load from URL**. 
 
 ```
 https://raw.githubusercontent.com/igvteam/igv/master/test/sessions/circview/schatz_paired-end.xml
@@ -85,10 +85,3 @@ https://raw.githubusercontent.com/igvteam/igv/master/test/sessions/circview/scha
 1. Click on the arcs to chromosome 17 to see both regions in IGV.
 
 1. Right click over the reads for the rightmost panel (chr 17 region) and select "Add Discordant Pairs to Circular View"
-
-### Chromatin Interactions
-
-Data courtesy of [The Wei Lab](https://www.jax.org/research-and-faculty/research-labs/the-wei-lab)
-
-Reference:  Oncogenic extrachromosomal DNA functions as mobile enhancers to globally amplify chromosomal transcription. Zhu et al (2021) [Cancer Cell DOI: 10.1016/j.ccell.2021.03.006](https://doi.org/10.1016/j.ccell.2021.03.006)
-
