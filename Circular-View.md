@@ -19,10 +19,6 @@ This page describes integration of IGV desktop with the IGV-JBrowse CircularView
 
         *  **Add SVs to Circular View**  - adds chords to the circular view for all variants in view that have info fields "CHR2" and "END". These fields are commonly added by Structural Variant callers.
 
-    * Interact tracks (BEDPE and INTERACT): 
-
-        * **Add Pairs to Circular View** -  Add chords to the circular view for all features in view.
-
     * Alignment tracks (BAM and CRAM) 
 
         * **Add Discordant Pairs to Circular View** - Add chords representing pairs separated by > 10 KB, or on separate chromosomes.
