@@ -30,5 +30,16 @@ This page describes integration of IGV desktop with the IGV-JBrowse Circular Vie
 
 ## Examples
 
+SKBR3 cell line
+
+Data courtesy of the [Schatz Lab](http://schatz-lab.org/publications/SKBR3/).      _**Complex rearrangements and oncogene amplifications revealed by long-read DNA and RNA sequencing of the SKBR3 breast cancer cell line**_, Nattestad et al. (2017) [Genome Research doi: 10.1101/gr.231100.117](https://genome.cshlp.org/content/28/8/1126).
+
+PacBio long read analysis
+
+Load the following session from the menu item **File > Load from URL**,  or [click to load](http://localhost:60151/load?file=https://raw.githubusercontent.com/igvteam/igv/master/test/sessions/circview/schatz_skbr3_longreads.xml)
+
+```
+https://raw.githubusercontent.com/igvteam/igv/master/test/sessions/circview/schatz_skbr3_longreads.xml
+```
 
 
