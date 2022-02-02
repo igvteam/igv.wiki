@@ -90,5 +90,5 @@ https://raw.githubusercontent.com/igvteam/igv/master/test/sessions/circview/scha
 
 Data courtesy of [The Wei Lab](https://www.jax.org/research-and-faculty/research-labs/the-wei-lab)
 
-Reference:  Oncogenic extrachromosomal DNA functions as mobile enhancers to globally amplify chromosomal transcription. Zhu et al (2021) [Cancer Cell](https://doi.org/10.1016/j.ccell.2021.03.006)
+Reference:  Oncogenic extrachromosomal DNA functions as mobile enhancers to globally amplify chromosomal transcription. Zhu et al (2021) [Cancer Cell DOI: 10.1016/j.ccell.2021.03.006](https://doi.org/10.1016/j.ccell.2021.03.006)
 
