@@ -11,9 +11,11 @@ This page describes the integration of IGV desktop with the IGV-JBrowse Circular
         * [igv-jbrowse-circularview-0.1.0.x86_64.rpm](https://igv.org/downloads/circview/igv-jbrowse-circularview-0.1.0.x86_64.rpm)
         * [igv-jbrowse-circularview_0.1.0_amd64.deb](https://igv.org/downloads/circview/igv-jbrowse-circularview_0.1.0_amd64.deb)
 
-2. Start IGV, open preferences (_View > Preferences > Advanced tab_), and check "Enable Circview"
+2. Start IGV, open preferences (_View > Preferences > Advanced tab_), and check "Enable Circview".
 
-3. In IGV, load one of the supported file types(see below).  Features can be added to the circular view from the right-click track menus:
+3. Start the IGV JBrowse CircularView app.
+
+4. In IGV, load one of the supported file types(see below).  Features can be added to the circular view from the right-click track menus:
 
     * Variant tracks (VCF):  
 
@@ -25,7 +27,7 @@ This page describes the integration of IGV desktop with the IGV-JBrowse Circular
 
         * **Add Split Reads to Circular View** - Add chords representing split reads.
 
-4. In the circular view, click on chords to display both ends in IGV split screen mode.
+5. In the circular view, click on chords to display both ends in IGV split screen mode.
 
 ## Examples
 
