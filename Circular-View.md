@@ -1,4 +1,4 @@
-This page describes integration of IGV desktop with the IGV-JBrowse CircularView application, a wrapper around the [JBrowse 2 circular view component](https://github.com/GMOD/jbrowse-components), for exploring structural variants and other long-distance interactions.  Currently this integration supports structural variants from VCF files, and paired and split-read alignments from BAM/CRAM files.   Support for bedPE and interact tracks is coming soon.
+This page describes the integration of IGV desktop with the IGV-JBrowse CircularView application, a wrapper around the [JBrowse 2 circular view component](https://github.com/GMOD/jbrowse-components), for exploring structural variants and other long-distance interactions.  Currently this integration supports structural variants from VCF files, and paired and split-read alignments from BAM/CRAM files.   Support for bedPE and interact tracks is coming soon.
 
 ## Quick Start
 
@@ -11,9 +11,9 @@ This page describes integration of IGV desktop with the IGV-JBrowse CircularView
         * [igv-jbrowse-circularview-0.1.0.x86_64.rpm](https://igv.org/downloads/circview/igv-jbrowse-circularview-0.1.0.x86_64.rpm)
         * [igv-jbrowse-circularview_0.1.0_amd64.deb](https://igv.org/downloads/circview/igv-jbrowse-circularview_0.1.0_amd64.deb)
 
-2. Start IGV, open preferences ("View > Preferences > Advanced tab), and check "Enable Circview"
+2. Start IGV, open preferences (_View > Preferences > Advanced tab_), and check "Enable Circview"
 
-3. Load one of the supported file types (see below).  Features can be added to the circular view from the track menus
+3. In IGV, load one of the supported file types(see below).  Features can be added to the circular view from the right-click track menus:
 
     * Variant tracks (VCF):  
 
@@ -25,7 +25,7 @@ This page describes integration of IGV desktop with the IGV-JBrowse CircularView
 
         * **Add Split Reads to Circular View** - Add chords representing split reads.
 
-4. Click on chords in the circular view to display both ends in IGV split screen mode.
+4. In the circular view, click on chords to display both ends in IGV split screen mode.
 
 ## Examples
 
