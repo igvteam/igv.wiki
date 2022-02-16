@@ -1,4 +1,4 @@
-This page describes the integration of IGV desktop with the IGV-JBrowse CircularView application, a wrapper around the [JBrowse 2 circular view component](https://github.com/GMOD/jbrowse-components), for exploring structural variants and other long-distance interactions.  Currently this integration supports structural variants from VCF files, and paired and split-read alignments from BAM/CRAM files.   Support for bedPE and interact tracks is coming soon.
+This page describes the integration of IGV desktop with the IGV-JBrowse CircularView application, a wrapper around the [JBrowse 2 circular view component](https://github.com/GMOD/jbrowse-components), for exploring structural variants and other long-distance interactions.  Currently this integration supports structural variants from VCF files, paired and split-read alignments from BAM/CRAM files, and arcs from bedPE and interact tracks.
 
 ## Quick Start
 
