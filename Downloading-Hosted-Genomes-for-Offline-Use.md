@@ -4,7 +4,7 @@ This page describes how to download a genome specification (json) file and confi
 
 **1. Download the .json genome specification file**
 
-For our ce11 example: ```wget https://s3.amazonaws.com/igv.org.genomes/ce11/ce11.json```
+For our ce11 example: ```curl -O https://s3.amazonaws.com/igv.org.genomes/ce11/ce11.json```
 
 ```
 {
