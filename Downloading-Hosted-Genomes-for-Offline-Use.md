@@ -1,10 +1,10 @@
-This page describes how to download a genome specification (json) file and configure it for offline use.   This requires downloading all dependent files, including the sequence.   The example uses C. elegans (ce11), for other genomes see the [Hosted Genomes](#hosted-genome-list) list below
+This page describes how to download a genome specification (json) file and configure it for use in IGV without an internet connection.  This requires downloading all dependent files, including the sequence. The following example uses C. elegans (ce11); for other genomes see the [Hosted Genomes](#hosted-genome-list) list below.
 
 ## Example
 
-**1. Download the json specification file**
+**1. Download the .json genome specification file**
 
-```wget https://s3.amazonaws.com/igv.org.genomes/ce11/ce11.json```
+For our ce11 example: ```wget https://s3.amazonaws.com/igv.org.genomes/ce11/ce11.json```
 
 ```
 {
@@ -35,7 +35,9 @@ This page describes how to download a genome specification (json) file and confi
 }
 ```
 
-**2. Download each file referenced by URL in the genome json file.  For our example (ce11.json) this includes**
+**2. Download the files referenced in the genome specification**
+ 
+For our example, these files are:
 
 * https://s3.amazonaws.com/igv.broadinstitute.org/genomes/seq/ce11/ce11.fa
 * https://s3.amazonaws.com/igv.broadinstitute.org/genomes/seq/ce11/ce11.fa.fai
@@ -44,7 +46,9 @@ This page describes how to download a genome specification (json) file and confi
 * https://s3.amazonaws.com/igv.org.genomes/ce11/refGene.sorted.txt.gz.tbi
 * https://s3.amazonaws.com/igv.org.genomes/locations/geneLocations_ce11.bed.gz
 
-**3. Edit ```ce11.json``` to reference the downloaded files.  Reference can be by URL or file path, and can be relative to the location of the ce11.json file.  Assuming the downloaded data files and ce11.json are in the same directory the updated json will look like this.**
+**3. Edit your local copy of the genome specification file**
+
+Your local copy of the .json file should reference the downloaded files. Reference can be by URL to a file on your local network, or by file path, which can be relative to the location of the .json file. Assuming the downloaded data files are in the same directory as the updated .json file, the ```c11.json``` file will look like this:
 
 ```
 {
@@ -75,14 +79,17 @@ This page describes how to download a genome specification (json) file and confi
 }
 ```
 
-**4. Load the updated ce11.json file from the ```Genomes > Load from File...``` menu.**
+**4. Use the local version of the genome in IGV**
 
+Load the updated .json genome specification file using the ```Genomes > Load from File...``` menu.
 
 
 
 ## Hosted Genome list
 
-Hosted genome list as of March 29, 2022.  
+List of specification files for IGV hosted genomes as of March 29, 2022. 
+
+[Note: Not all IGV genomes have a corresponding .json file that can be downloaded for local use.]
 
 | Genome | JSON configuration file |
 | -----------  | ----------- |
