@@ -1,8 +1,8 @@
-This page describes how to download a genome specification (json) file and configure it for offline use.   This requires downloading all dependent files, including the sequence.   The example uses C. elegans (ce11), for other genomes see the **Hosted Genomes** list below
+This page describes how to download a genome specification (json) file and configure it for offline use.   This requires downloading all dependent files, including the sequence.   The example uses C. elegans (ce11), for other genomes see the [Hosted Genomes](#hosted-genome-list) list below
 
 ## Example
 
-### 1. Download the json specification file
+**1. Download the json specification file**
 
 ```wget https://s3.amazonaws.com/igv.org.genomes/ce11/ce11.json```
 
@@ -35,7 +35,7 @@ This page describes how to download a genome specification (json) file and confi
 }
 ```
 
-### 2. Download each file referenced by URL in the genome json file.  For our example (ce11.json) this includes
+**2. Download each file referenced by URL in the genome json file.  For our example (ce11.json) this includes**
 
 * https://s3.amazonaws.com/igv.broadinstitute.org/genomes/seq/ce11/ce11.fa
 * https://s3.amazonaws.com/igv.broadinstitute.org/genomes/seq/ce11/ce11.fa.fai
@@ -44,7 +44,7 @@ This page describes how to download a genome specification (json) file and confi
 * https://s3.amazonaws.com/igv.org.genomes/ce11/refGene.sorted.txt.gz.tbi
 * https://s3.amazonaws.com/igv.org.genomes/locations/geneLocations_ce11.bed.gz
 
-### 3. Edit ```ce11.json``` to reference the downloaded files.  Reference can be by URL or file path, and can be relative to the location of the ce11.json file.  Assuming the downloaded data files and ce11.json are in the same directory the updated json will look like this.
+**3. Edit ```ce11.json``` to reference the downloaded files.  Reference can be by URL or file path, and can be relative to the location of the ce11.json file.  Assuming the downloaded data files and ce11.json are in the same directory the updated json will look like this.**
 
 ```
 {
@@ -74,10 +74,13 @@ This page describes how to download a genome specification (json) file and confi
   ]
 }
 ```
-### 4. Load the updated ce11.json file from the **Genomes > Load from File...** menu.
+
+**4. Load the updated ce11.json file from the ```Genomes > Load from File...``` menu.**
 
 
-********## Hosted Genome list
+
+
+## Hosted Genome list
 
 Hosted genome list as of March 29, 2022.  
 
