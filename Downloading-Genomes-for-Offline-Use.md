@@ -1,4 +1,6 @@
-This page describes how to download a genome specification (json) file and configure it for offline use.   This requires downloading all dependent files, including the sequence.
+This page describes how to download a genome specification (json) file and configure it for offline use.   This requires downloading all dependent files, including the sequence.   The example uses C. elegans (ce11), for other genomes see the **Hosted Genomes** list below
+
+## Example
 
 ### 1. Download the json specification file
 
@@ -75,7 +77,7 @@ This page describes how to download a genome specification (json) file and confi
 ### 4. Load the updated ce11.json file from the **Genomes > Load from File...** menu.
 
 
-## Hosted Genome list
+********## Hosted Genome list
 
 Hosted genome list as of March 29, 2022.  
 
