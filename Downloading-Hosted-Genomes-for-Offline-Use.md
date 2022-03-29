@@ -48,7 +48,7 @@ For our example, these files are:
 
 **3. Edit your local copy of the genome specification file**
 
-Your local copy of the .json file should reference the downloaded files. Reference can be by URL to a file on your local network, or by file path, which can be relative to the location of the .json file. Assuming the downloaded data files are in the same directory as the updated .json file, the ```c11.json``` file will look like this:
+Your local copy of the .json file should reference the downloaded files. Reference can be by URL to a file on your local network, or by file path, which can be relative to the location of the .json file. Assuming the downloaded data files are in the same directory as the .json file, the ```ce11.json``` file will look like this:
 
 ```
 {
