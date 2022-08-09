@@ -1,4 +1,4 @@
-## New coloring option "Color alignments by > base modification (5mC)"
+## New coloring option _**Color alignments by > base modification (5mC)**_
 
 This coloring scheme is designed to create visualizations of alignments with modified bases specified with MM and ML 
 tags (see the [Sam Tags specification](https://samtools.github.io/hts-specs/SAMtags.pdf)) that are consistent with 
@@ -15,7 +15,7 @@ modification.  In this scheme color for modified bases is assigned based on the 
 
 ### Example screenshots
 
-Red bases represent bases with probability of 5mC (5-Methylcytosine) modification > 50%,  blue bases with probability of 5mC modification < 50%.
+Red bases indicate probability of 5-Methylcytosine (5mC) modification > 50%,  blue indicate probability of 5mC modification < 50%.
 
 
 [[/img/5mc.png|5mC visualization]]
