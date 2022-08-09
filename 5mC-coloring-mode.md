@@ -6,7 +6,7 @@ This coloring scheme was designed to provide visualization of 5-Methylcytosine (
 
 * Base modifiations with probility > 50% are colored red
 
-* In both cases alpha transparency is applied with the degree of transparency proportional to the distance of probability from 50%.  So base modifications with probability 0% are solid blue, base modifications with probability of 100% solid red,  with increasing alpha shading applied in both cases as probability approaches 50%
+In both cases alpha transparency is applied with the degree of transparency proportional to the distance of probability from 50%.  So base modifications with probability 0% are solid blue, base modifications with probability of 100% solid red,  with increasing alpha shading applied as probability approaches 50%
 
 
 ### Example screenshots
