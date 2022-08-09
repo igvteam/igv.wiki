@@ -1,4 +1,4 @@
-## New coloring option "Color alignments by > base modification (5mc)
+## New coloring option "Color alignments by > base modification (5mc)"
 
 This coloring scheme is designed to create visualizations of alignments with modified bases specified with MM and ML tags (see the [Sam Tags specification](https://samtools.github.io/hts-specs/SAMtags.pdf)) that are consistent with the color scheme for bisulfite sequencing experiments.  While designed for consistency with prior visualizations of methylation data,  it can be used with any modification, not just 5mC.  In this scheme color for modified bases is assigned based on the probability of the modification.  Specifically
 
