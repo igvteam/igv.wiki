@@ -12,7 +12,7 @@ This coloring scheme was designed to provide visualization of 5-Methylcytosine (
 ### Example screenshots
 
 Red bases indicate probability of 5-Methylcytosine (5mC) modification > 50%,  blue indicate probability of 5mC modification < 50%.
-
+ 
 
 [[/img/5mc.png|5mC visualization]]
 
