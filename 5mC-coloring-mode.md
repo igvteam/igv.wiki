@@ -6,6 +6,8 @@ This alignment coloring scheme was designed to provide visualization of 5-Methyl
 
 * Base modifications with probability > 50% are colored red
 
+* Alignments are colored to indicate strand
+
 In both cases alpha transparency is applied, with the degree of transparency increasing as probability approaches 50%. So base modifications with probability 0% are solid blue, base modifications with probability of 100% solid red.
 
 
