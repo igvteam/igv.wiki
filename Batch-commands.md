@@ -53,6 +53,7 @@ viewaspairs | trackName | 	Set the display mode for an alignment track to "View 
 
 ### Group option values
 
+* ALIGNED_READ_LENGTH
 * BASE_AT_POS <locus>
 * FIRST_OF_PAIR_STRAND
 * HAPLOTYPE
