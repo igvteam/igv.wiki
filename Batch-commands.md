@@ -27,7 +27,7 @@ setSleepInterval|  ms |	Sets a delay (sleep) time in milliseconds.  The sleep in
 setTrackHeight | height trackName | Set the specified track's height in integer units.  trackName is required.
 snapshotDirectory | path	| Sets the directory in which to write images.
 snapshot | filename	| Saves a snapshot of the IGV window to an image file.  If filename is omitted, writes a PNG file with a filename generated based on the locus.  If filename is specified, the filename extension determines the image file format, which must be either .png or .svg.
-sort | option locus | Sorts alignment or segmented copy number tracks.  See below for valid option values.  If supplied,  the locus option can define a single position, or a range.  If absent sorting will be based on the region in view for segmented copy number, or the center position of the region in view for alignment tracks.
+sort | option locus | Sorts alignment or segmented copy number tracks.  See below for valid option values.  If supplied,  the locus option can define a single position for alignments, or a range for copy number.  If absent sorting will be based on the center position of the region in view for alignment tracks, or the average over the entire region in view for segmented copy number.
 squish | trackName | 	Squish a given trackName. trackName is optional, and if it is not supplied all annotation tracks are squished.
 viewaspairs | trackName | 	Set the display mode for an alignment track to "View as pairs".  trackName is optional.
 
