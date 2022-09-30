@@ -92,3 +92,4 @@ viewaspairs | trackName | 	Set the display mode for an alignment track to "View 
 * READNAME
 * SAMPLE
 * STRAND
+* ALIGNEDREADLENGTH
