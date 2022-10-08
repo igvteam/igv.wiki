@@ -3,13 +3,11 @@ This page describes the integration of IGV desktop with the IGV-JBrowse Circular
 ## Quick Start
 
 1. Download and install the IGV JBrowse CircularView app for your platform 
-
-    * MacOS [IGV JBrowse CircularView-0.1.0.dmg](https://igv.org/downloads/circview/IGV%20JBrowse%20CircularView-0.1.0.dmg)
-    * Windows [IGV JBrowse CircularView Setup 0.1.0.exe](https://igv.org/downloads/circview/IGV%20JBrowse%20CircularView%20Setup%200.1.0.exe)
+    * Mac - coming soon
+    * Windows [IGV JBrowse CircularView Setup 0.1.1.exe](https://igv.org/downloads/circview/IGV%20JBrowse%20CircularView%20Setup%200.1.1.exe)
     * Linux 
-        * [IGV JBrowse CircularView-0.1.0.AppImage](https://igv.org/downloads/circview/IGV%20JBrowse%20CircularView-0.1.0.AppImage)    _Note: must chmod+x after downloading_.
-        * [igv-jbrowse-circularview-0.1.0.x86_64.rpm](https://igv.org/downloads/circview/igv-jbrowse-circularview-0.1.0.x86_64.rpm)
-        * [igv-jbrowse-circularview_0.1.0_amd64.deb](https://igv.org/downloads/circview/igv-jbrowse-circularview_0.1.0_amd64.deb)
+        * [IGV JBrowse CircularView-0.1.1.AppImage](https://igv.org/downloads/circview/IGV%20JBrowse%20CircularView-0.1.1.AppImage)    _Note: must chmod+x after downloading_.
+        
 
 2. Start IGV, open preferences (_View > Preferences > Advanced tab_), and check "Enable Circview".
 
