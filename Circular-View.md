@@ -9,7 +9,7 @@ This page describes the integration of IGV desktop with the IGV-JBrowse Circular
         * [IGV JBrowse CircularView-0.1.1.AppImage](https://igv.org/downloads/circview/IGV%20JBrowse%20CircularView-0.1.1.AppImage)    _Note: must chmod+x after downloading_.
         
 
-2. Start IGV, open preferences (_View > Preferences > Advanced tab_), and check "Enable Circview".
+2. Start IGV, open preferences (_View > Preferences > Advanced tab_), and insure "Enable port" is checked.  For IGV versions <= 2.14.1 also insure that "Enable Circview" is checked.  This option is located at the bottom of the Advanced preferences page.
 
 3. Start the IGV JBrowse CircularView app.
 
