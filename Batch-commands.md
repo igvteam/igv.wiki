@@ -31,7 +31,7 @@ sort | option locus direction| Sorts alignment or segmented copy number tracks. 
 squish | trackName | 	Squish a given trackName. trackName is optional, and if it is not supplied all annotation tracks are squished.
 viewaspairs | trackName | 	Set the display mode for an alignment track to "View as pairs".  trackName is optional.
 setAccessToken | token host | Set an access token to be used in an ```Authorization: bearer" header for all requests to host.  If host is omitted token is used for all requests.  Since release 2.14.2
-clearAccessToken | | Clears access token.  Since release 2.14.2
+clearAccessTokens | | Clears all access tokens.  Since release 2.14.2
 
 ### ColorBy option values
 
