@@ -6,6 +6,10 @@ SMRT kinetics coloring is enable from the "Third Gen" tab of the user preference
 
 [[/img/smrtKineticsPreference.png|SMRT kinetics preference]]
 
+When enable, SMRT kinetics options appear in the "Color By" list of the alignment track menu
+
+[[/img/smrtKineticsMenuOptions.png|SMRT kinetics menu]]
+
 
 ## SMRT kinetics color options
 
