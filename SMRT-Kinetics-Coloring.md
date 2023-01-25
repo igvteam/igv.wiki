@@ -8,7 +8,7 @@ SMRT kinetics coloring is enable from the "Third Gen" tab of the user preference
 
 When enable, SMRT kinetics options appear in the "Color By" list of the alignment track menu
 
-[[/img/smrKineticsMenuOptions.png|SMRT kinetics menu]]
+<img src="../img/smrKineticsMenuOptions.png" height="400"/>
 
 
 ## SMRT kinetics color options
