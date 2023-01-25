@@ -2,11 +2,11 @@ This page describes new coloring options for PacBio SMRT kinetics available in r
 
 ## Enabling SMRT kinetics coloring
 
-SMRT kinetics coloring is enable from the "Third Gen" tab of the user preferences window
+SMRT kinetics coloring is enabled from the "Third Gen" tab of the user preferences window
 
 [[/img/smrtKineticsPreference.png|SMRT kinetics preference]]
 
-When enable, SMRT kinetics options appear in the "Color By" list of the alignment track menu
+When enabled, SMRT kinetics options appear in the "Color By" list of the alignment track menu
 
 <img src="https://github.com/igvteam/igv/wiki/img/smrKineticsMenuOptions.png" height="400"/>
 
