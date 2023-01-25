@@ -1,4 +1,4 @@
-This page describes new coloring options for   PacBio SMRT kinetics is available in release 2.15.5.   
+This page describes new coloring options for PacBio SMRT kinetics available in release 2.16.0
 
 ## Enabling SMRT kinetics coloring
 
