@@ -6,7 +6,7 @@ colorBy | option tagName | Sets the "color by" option for alignment tracks.  For
 echo	| param | Writes the value of "param" back to the response, or if param is not specified "echo".  
 exit	| | Exit (close) the IGV application.
 expand | trackName |	Expands a given trackName. trackName is optional, however, and if it is not supplied all tracks are expanded.
-genome | genomeIdOrPath |	Selects a genome by id, or loads a genome (or indexed fasta) from the supplied path.
+genome | genomeIdOrPath |	Selects a genome by id, or loads a genome (or indexed fasta) from the supplied path.  _**Note: this command will start a new session clearing any currently loaded tracks.  It is recommended that the genome be specified as the first command in a script.**_
 goto | locus or listOfLoci |	| Scrolls to a single locus or a space-delimited list of loci. If a list is provided, these loci will be displayed in a split screen view.  Use any syntax that is valid in the IGV search box.  
 group |  option tagName |	Alignment tracks only.   Group alignments by the specified option.  See below for valid option values.  For option "TAG" also specify the tag name.
 load |  file |	Loads a data or session file by specifying a full path to a local file or a URL. To explicitly specify a path to an index file use the optional "index=" parameter. For examples ```load foo.bam index=bar.bai```
