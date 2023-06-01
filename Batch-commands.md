@@ -16,6 +16,8 @@ overlay | overlaidTrackName trackNames | Overlay a list of tracks.  ```trackName
 preference|  key value | 	Temporarily set the preference named key to the specified value. This preference only lasts until IGV is shut down. The complete set of preference keys are listed in the file "preferences.tab" [here](https://raw.githubusercontent.com/igvteam/igv/master/src/main/resources/org/broad/igv/prefs/preferences.tab).  The first column is the key, the third column is the value type.  For ```select``` value types the permitted values follow as a list delimited by the character "\|".
 region | chr start end	| Defines a region of interest bounded by the two loci (e.g., region chr1 100 200).
 saveSession  | filename | Save the current session. It is recommended that a full path be used for filename.  IGV release 2.11.1 |
+scrollToTrack | trackName | Scroll panel if neccessary so specified track is at the top
+scrollToTop |  | Scroll all panels to top position.  Useful prior to snapshots.
 separate | overlaidTrackName | Separate an overlaid track into its constituitive tracks.  This undos ```overlay```.  _**Release 2.12.0**_ |
 setAltColor | colorString trackName | Set the track "altColor", used for negative values in a wig track or negative strand features.  See description of setColor below.   IGV release 2.11.1 |
 setColor | colorString trackName | Set the track color.  colorString can be a comma delimited rgb string with components in the range 0-255, for example ```255,0,0```, or a hex color string, for example ```FF0000```.   IGV release 2.11.1 |
